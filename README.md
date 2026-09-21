@@ -26,6 +26,7 @@
 
 ### ✨  Other
 
+- [talus](https://github.com/BartoszOsiej/talus-process-monitor) - eBPF-based ransomware detection & response agent for Linux (Rust/aya): sliding-window syscall heuristics with automated SIGKILL containment
 - [CryptoSearch](https://www.bleepingcomputer.com/download/cryptosearch/)
 - [RansomNoteCleaner](https://www.bleepingcomputer.com/download/ransomnotecleaner/)
 - [RAASNet](https://github.com/leonv024/RAASNet)

@@ -46,6 +46,7 @@
     - [PDF](https://www.cyber.gc.ca/sites/default/files/cyber/2021-12/itsm00099-ransomware-playbook-2021-final3-en.pdf)
   - [Ransomware Template](https://github.com/counteractive/incident-response-plan-template/blob/master/playbooks/playbook-ransomware.md) from Counteractive
   - [Microsoft DART ransomware approach and best practices](https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-dart-ransomware-approach)
+  - [Files encrypted by ransomware: what to do first](https://www.save-my-disk.com/en/blog/files-encrypted-by-ransomware-what-to-do) - Step-by-step guide for victims: isolate, preserve evidence, identify the strain, check for free decryptors
 
 ## 🖼️  Infographics
   - [Ransomware Families](https://heimdalsecurity.com/blog/wp-content/uploads/ransowmare-families-f-secure-1.jpg) - A diagram from F-Secure of ransomware families from 2012-2017.
